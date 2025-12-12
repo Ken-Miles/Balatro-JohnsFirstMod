@@ -1,0 +1,5 @@
+{
+    "Lua.workspace.library": ["C:\\Users\\j\\AppData\\Roaming\\Balatro\\Mods\\smods", "C:\\Users\\j\\Documents\\balatro\\mods\\utils\\balatro-lsp", "C:\\Users\\j\\Documents\\balatro\\mods\\utils\\lovely-x86_64-pc-windows-msvc"],
+    "Lua.diagnostics.globals": ["balatro", "smods"],
+    "editor.defaultFormatter": "sumneko.lua"
+}

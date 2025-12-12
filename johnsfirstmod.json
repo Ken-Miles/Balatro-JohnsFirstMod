@@ -1,0 +1,14 @@
+{
+    "id": "johnsfirstmod",
+    "name": "John's First Mod",
+    "author": ["Ken-Miles"],
+    "description": "fucking around with making balatro mods",
+    "prefix": "jfm",
+    "main_file": "main.lua",
+	"display_name": "John's First Mod",
+    "badge_colour": "0a1694",
+    "dependencies": [
+        "Steamodded (>=1.0.0~ALPHA-1225a)"
+    ],
+    "version": "1.0.0"
+}
